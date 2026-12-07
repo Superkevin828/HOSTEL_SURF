@@ -1,7 +1,7 @@
 // Creates (or promotes) the admin account.
 //   npm run create-admin -- you@example.com "a-strong-password" "Your Name"
 require('dotenv').config({ quiet: true });
-
+       
 const missing = ['SUPABASE_URL', 'SUPABASE_ANON_KEY', 'SUPABASE_SERVICE_ROLE_KEY'].filter((k) => !process.env[k]);
 if (missing.length) {
   console.error(`Missing in backend/.env: ${missing.join(', ')}`);
